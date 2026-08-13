@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">KmLocation</string>
+    <string name="trip_history">Safarlar tarixi</string>
+    <string name="trip_detail">Safar tafsilotlari</string>
+</resources>
